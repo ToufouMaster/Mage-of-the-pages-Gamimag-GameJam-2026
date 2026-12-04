@@ -1083,6 +1083,7 @@ label_settings = SubResource("LabelSettings_jbmwm")
 
 [node name="RetryButton" type="Button" parent="." unique_id=566505694]
 visible = false
+z_index = 2
 offset_left = 905.0
 offset_top = 743.0
 offset_right = 1615.0
@@ -1091,6 +1092,7 @@ flat = true
 
 [node name="RoundLabel" type="Label" parent="." unique_id=1938743174]
 visible = false
+z_index = 2
 offset_left = 830.0
 offset_top = 120.0
 offset_right = 1530.0

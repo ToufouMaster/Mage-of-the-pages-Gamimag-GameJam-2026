@@ -12,6 +12,15 @@ var spawn_timer : Timer
 func _ready() -> void:
 	FuncSingleton.start_match.connect(start_match)
 	FuncSingleton.end_match.connect(end_match)
+	FuncSingleton.game_over.connect(game_over)
+
+func game_over():
+	spawn_timer.stop()
+	clear_enemies()
+
+func clear_enemies():
+	for child in self.get_children():
+		child.queue_free()
 
 func start_match():
 	budget = MainSingleton.round * (30 + MainSingleton.round)
@@ -23,8 +32,7 @@ func start_match():
 
 func end_match():
 	spawn_timer.timeout.disconnect(spawn_batch_of_ennemies)
-	for child in self.get_children():
-		child.queue_free()
+	clear_enemies()
 
 const SPAWN_OFFSET = 200
 
