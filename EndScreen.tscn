@@ -39,6 +39,7 @@ font_size = 100
 font_color = Color(0.09411765, 0.043137256, 0, 1)
 
 [node name="Node2D" type="Node2D" unique_id=1638278445]
+z_index = 2
 script = ExtResource("1_3w1jx")
 
 [node name="Label" type="Label" parent="." unique_id=1560104470]

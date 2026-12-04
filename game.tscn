@@ -1036,6 +1036,7 @@ metadata/_edit_lock_ = true
 color = Color(0.2265625, 0.2265625, 0.2265625, 1)
 
 [node name="StartButton" type="Button" parent="." unique_id=179149460]
+visible = false
 offset_left = 700.0
 offset_top = 100.0
 offset_right = 1700.0
