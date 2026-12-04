@@ -589,7 +589,6 @@ root_node = NodePath("../..")
 libraries/ = SubResource("AnimationLibrary_4v2jo")
 
 [node name="SpellBook" parent="." unique_id=945037119 instance=ExtResource("4_ryrav")]
-visible = false
 
 [node name="Spells" type="Node" parent="SpellBook" unique_id=1352504095]
 
@@ -718,6 +717,7 @@ occluder = SubResource("OccluderPolygon2D_xfvwf")
 one_shot = true
 
 [node name="Bottom" type="Sprite2D" parent="SpellBook/Hourglass" unique_id=600333943]
+visible = false
 light_mask = 2
 z_index = 1
 position = Vector2(96, 150.00002)
@@ -742,10 +742,9 @@ texture = ExtResource("20_i2p71")
 light_mask = 2
 z_index = 1
 position = Vector2(100, 165)
-emitting = false
 amount = 50
-amount_ratio = 0.0
-lifetime = 0.001
+amount_ratio = 0.72
+lifetime = 0.75
 fixed_fps = 20
 local_coords = true
 process_material = SubResource("ParticleProcessMaterial_0j531")
@@ -809,7 +808,6 @@ volume_db = 10.0
 parameters/looping = true
 
 [node name="Shop" type="Node2D" parent="." unique_id=1435067064]
-visible = false
 script = ExtResource("36_mljfx")
 spells = Array[PackedScene]([ExtResource("11_hb5m1"), ExtResource("14_7knny"), ExtResource("6_hve3p"), ExtResource("13_qhcbd"), ExtResource("8_e36ub"), ExtResource("5_mfdv2"), ExtResource("12_x5p1p"), ExtResource("7_mfdv2"), ExtResource("16_7knny"), ExtResource("17_cfc7e"), ExtResource("15_dhpj7"), ExtResource("37_jo4nb")])
 stickers = Array[Texture2D]([ExtResource("37_qpefm"), ExtResource("38_tb2lt"), ExtResource("39_cfc7e"), ExtResource("40_gh0px"), ExtResource("41_v33yl"), ExtResource("42_2tki7"), ExtResource("43_ib7ph"), ExtResource("44_vuohh"), ExtResource("48_ra4rb")])
